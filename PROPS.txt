@@ -1,0 +1,47 @@
+Vegeta props:
+
+1. Lançar ataques de KI.
+    1.1. Gerenciamento de KI oculto.
+    1.2. Posicionamento específico de acordo com ataque.
+2. Morte.
+3. Transformar em SSJ quando 50% da vida.
+    3.1. Aumentar seus atributos quando isso ocorrer.
+4. Movimentação mais inteligente.
+
+
+Game props:
+
+1. Controle de carga de KI
+2. Transformação (trocar de nome)
+    2.1. Invencibilidade durante
+3. Classe de Ataque, para configuração de ataques.
+4. Configuração da Arena:
+    4.1. Paredes e Chão
+    4.2. Background
+    4.3. Backgrounds VFX (Escuridão, Clarão)
+
+Vegeta Movimentação:
+
+1. Condições de Aproximação: (approachConditions).
+    - Não precisa recarregar
+    - Pretende atacar fisicamente (recoilConditions).
+2. Condições de Afastamento:
+    - Recebeu um combo
+    - Precisa recarregar
+3. Condições de Ataque: (attackConditions).
+    - Está perto o bastante
+4. Condições de Ataque Especial: (specialAtkConditions).
+    - Não pretende atacar normalmente
+    - Está com carga suficiente
+5. Condições de Recarga: (rechargeConditions).
+    - Está com pouco KI.
+    - Desejava fazer um ataque especial.
+6. Condição de Transformação:
+    - Vida baixou de 50% para baixo (E)
+    - Ainda não se transformou.
+
+Vegeta Intentions:
+
+    - Aproximar 
+    - Atacar
+    - Atacar Especial

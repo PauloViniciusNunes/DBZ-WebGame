@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game</title>
+    <link rel="icon" href="scr/ico/ico.png" type="image/x-icon">
+    <!-- Estilos -->
+    <link rel="stylesheet" href="styles/character.css">
+    <link rel="stylesheet" href="styles/ambient.css">
+    <link rel="stylesheet" href="styles/vegeta.css">
+    <link rel="stylesheet" href="styles/ui.css">
+    <link rel="stylesheet" href="styles/powers.css">
+    <!-- Scripts -->
+    <script type="module" src="scripts/goku.js" defer></script>
+    <script type="module" src="scripts/vegeta.js" defer></script>
+    <script type="module" src="scripts/gameEngine.js" defer></script>
+</head>
+<body>
+    <main>
+
+        <div class="goku-aura-ki"></div>
+        <div class="vegeta-aura-ki"></div>
+
+        <div class="main-char" id="main-char">
+            <div id="char-img"></div>
+        </div>
+        <div class="vegeta enemy" id="vegeta">
+            <div id="vegeta-img"></div>
+        </div>
+        <div id="floor" class="floor collisive"></div>
+    </main>
+
+    <div id="goku-bars">
+        <div class="life-border-bar">
+            <div class="life-subbar">
+                <p id="life-text">100%</p>
+                <div id="life-bar"></div>
+            </div> 
+        </div>
+
+        <div class="ki-border-bar">
+            <div class="ki-subbar">
+                <p id="ki-text">100%</p>
+                <div id="ki-bar"></div>
+            </div>
+        </div>        
+    </div>
+    
+    <div id="vegeta-bars">
+        <div class="life-border-bar">
+            <div class="life-subbar">
+                <p id="vegeta-life-text">100%</p>
+                <div id="vegeta-life-bar"></div>
+            </div>            
+        </div>
+    </div>
+
+</body>
+</html>

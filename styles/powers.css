@@ -1,0 +1,51 @@
+.blast
+{
+    margin: 0;
+    padding: 0;
+
+    transform-origin: center;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+
+    animation: blast-animation 0.2s linear infinite;
+}
+
+@keyframes blast-animation
+{
+    0%   {background-image: url("../scr/vfx/sprite-4-2.png");}
+    100% {background-image: url("../scr/vfx/sprite-4-9.png");}
+}
+
+.goku-aura-ki,
+.vegeta-aura-ki
+{
+
+    position: absolute;
+    left: 0%;
+    top: 0%;
+
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+
+    width: 8rem;
+    height: 14rem;
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    image-rendering: pixelated;
+    animation: aura-ki 0.3s linear infinite;
+
+    z-index: 4;
+}
+
+@keyframes aura-ki 
+{
+    0%   {background-image: url(../scr/vfx/Aura1.png);}
+    50%  {background-image: url(../scr/vfx/Aura2.png);}
+    100% {background-image: url(../scr/vfx/Aura3.png);}
+}

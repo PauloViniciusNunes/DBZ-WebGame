@@ -1,0 +1,140 @@
+#goku-bars
+{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    padding: 1rem;
+}
+
+#goku-bars .life-border-bar,
+#goku-bars .ki-border-bar
+{
+    background-image: linear-gradient(to right,gray, rgb(85, 85, 85));
+    padding: 5px;
+    border-radius: 20px;
+}
+
+#goku-bars .life-subbar,
+#goku-bars .ki-subbar
+{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 20rem;
+    height: 2rem;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#goku-bars .ki-subbar
+{
+    width: 15rem;
+}
+
+#goku-bars .life-border-bar
+{
+    width: 20rem;
+    height: 2rem;
+}
+#goku-bars .ki-border-bar
+{
+    width: 15rem;
+    height: 2rem;
+}
+
+#goku-bars #life-bar,
+#goku-bars #ki-bar
+{
+    position: absolute;
+    left: 0%;
+    display: flex;
+    width: 20rem;
+    height: 2rem;
+    background-image: linear-gradient(to left,rgb(22, 201, 22), rgb(14, 110, 14));
+    margin-bottom: 0px;
+    z-index: 20;
+
+    align-items: center;
+    justify-content: center;
+
+
+    transition: 0.5s;
+}
+
+#life-text,
+#ki-text
+{
+    position: absolute;
+    color: white;
+    font-weight: bold;
+    font-size: larger;
+    z-index: 21;
+}
+
+#goku-bars #ki-bar
+{
+    background-image: linear-gradient(to left,rgb(20, 74, 224), rgb(18, 58, 168));
+    width: 15rem;
+}
+
+#vegeta-bars
+{
+    position: absolute;
+    bottom: 5%;
+    margin-left: 25vh;
+    display: flex;
+    flex-direction: row;
+    justify-items: center;
+    align-items: center;
+    text-align: center;
+    height: 4rem;
+    width: 50rem;
+}
+
+#vegeta-bars .life-border-bar
+{
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    background-image: linear-gradient(to right,gray, rgb(85, 85, 85));
+    border-radius: 40px;
+    height: 90%;
+    width: 100%;
+    padding: 10px;
+}
+
+#vegeta-bars .life-subbar
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+    overflow: hidden;
+    background-color: rgba(255, 0, 0, 0.4);
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+#vegeta-bars .life-subbar p
+{
+    position: absolute;
+    z-index: 2;
+
+    color: white;
+    font-weight: bold;
+    
+}
+
+#vegeta-bars #vegeta-life-bar
+{
+    position: absolute;
+    left: 0%;
+    background-image: linear-gradient(to left,rgb(255, 0, 0), rgb(128, 20, 20));
+    width: 100%;
+    height: 100%;
+    transition: 0.5s;
+
+}

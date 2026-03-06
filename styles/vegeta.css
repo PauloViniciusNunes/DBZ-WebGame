@@ -1,0 +1,147 @@
+.vegeta {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 5rem;
+    height: 5rem;
+    padding: 0;
+}
+
+.vegeta #vegeta-img {
+    position: absolute;
+    display: block;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url("../scr/vegeta/Vegeta11.png");
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    image-rendering: pixelated;
+    animation: vegeta-idle 1s steps(2) infinite;
+    z-index: 2;
+}
+
+@keyframes vegeta-idle {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta7.png');
+    }
+
+    25% {
+        background-image: url('../scr/vegeta/Vegeta8.png');
+    }
+
+    50% {
+        background-image: url('../scr/vegeta/Vegeta9.png');
+    }
+
+    75% {
+        background-image: url('../scr/vegeta/Vegeta10.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta10.png');
+    }
+}
+
+@keyframes vegeta-jump {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta21.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta22.png');
+    }
+}
+
+@keyframes vegeta-fall {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta21.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta21.png');
+    }
+}
+
+@keyframes vegeta-walk {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta15.png');
+    }
+
+    33% {
+        background-image: url('../scr/vegeta/Vegeta16.png');
+    }
+
+    66% {
+        background-image: url('../scr/vegeta/Vegeta17.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta18.png');
+    }
+}
+
+@keyframes vegeta-attack-1 {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta196.png');
+    }
+
+    33% {
+        background-image: url('../scr/vegeta/Vegeta197.png');
+    }
+
+    66% {
+        background-image: url('../scr/vegeta/Vegeta198.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta203.png');
+    }
+}
+
+@keyframes vegeta-attack-2 {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta214.png');
+    }
+
+    33% {
+        background-image: url('../scr/vegeta/Vegeta215.png');
+    }
+
+    66% {
+        background-image: url('../scr/vegeta/Vegeta216.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta217.png');
+    }
+}
+
+@keyframes vegeta-attack-3 {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta209.png');
+    }
+
+    33% {
+        background-image: url('../scr/vegeta/Vegeta210.png');
+    }
+
+    66% {
+        background-image: url('../scr/vegeta/Vegeta211.png');
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta212.png');
+    }
+}
+
+@keyframes vegeta-damage {
+    0% {
+        background-image: url('../scr/vegeta/Vegeta552.png')
+    }
+
+    100% {
+        background-image: url('../scr/vegeta/Vegeta552.png')
+    }
+}

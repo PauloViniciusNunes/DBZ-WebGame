@@ -1,0 +1,95 @@
+#main-char
+{
+    position: relative;
+    height: 5rem;
+    width: 5rem;
+    padding: 0;
+}
+
+#char-img
+{
+    position: absolute;
+    display: block;
+    margin: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url("../scr/main-char/sprites/sprite-1-1.png");
+    image-rendering: pixelated;
+    background-position: center;
+    background-size: contain;
+    overflow: visible;
+    background-repeat: no-repeat;
+    animation: idle 2s steps(2) infinite
+}
+
+@keyframes goku-idle
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-1-1.png");}
+    25%  {background-image: url("../scr/main-char/sprites/sprite-1-2.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-1-3.png");}
+    75%  {background-image: url("../scr/main-char/sprites/sprite-1-4.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-1-4.png");}
+}
+
+@keyframes goku-recharging 
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-8-5.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-8-6.png")}
+}
+
+@keyframes goku-walk
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-1-5.png");}
+    25%  {background-image: url("../scr/main-char/sprites/sprite-1-6.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-1-7.png");}
+    75%  {background-image: url("../scr/main-char/sprites/sprite-1-8.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-1-5.png");}
+}
+
+@keyframes goku-jump
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-2-5.png");}
+    25%  {background-image: url("../scr/main-char/sprites/sprite-2-5.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-2-4.png");}
+    75%  {background-image: url("../scr/main-char/sprites/sprite-2-4.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-2-4.png");}
+}
+
+@keyframes goku-fall 
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-2-6.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-2-6.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-2-6.png");}
+}
+
+@keyframes goku-attack-2
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-9-10.png");}
+    25%  {background-image: url("../scr/main-char/sprites/sprite-10-1.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-10-2.png");}
+    75%  {background-image: url("../scr/main-char/sprites/sprite-10-3.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-10-4.png");}
+}
+
+@keyframes goku-attack-3
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-13-5.png");}
+    25%  {background-image: url("../scr/main-char/sprites/sprite-13-6.png");}
+    50%  {background-image: url("../scr/main-char/sprites/sprite-13-7.png");}
+    75%  {background-image: url("../scr/main-char/sprites/sprite-13-9.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-13-7.png");}
+}
+
+@keyframes goku-attack-1
+{
+    0%   {background-image: url("../scr/main-char/sprites/sprite-13-1.png");}
+    33%  {background-image: url("../scr/main-char/sprites/sprite-13-2.png");}
+    66%  {background-image: url("../scr/main-char/sprites/sprite-13-4.png");}
+    100%  {background-image: url("../scr/main-char/sprites/sprite-13-5.png");}
+}
+
+@keyframes goku-damage
+{
+    0% {background-image: url("../scr/main-char/sprites/sprite-2-10.png");}
+    100% {background-image: url("../scr/main-char/sprites/sprite-2-10.png");}
+}
